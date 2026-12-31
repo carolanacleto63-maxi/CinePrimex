@@ -37,7 +37,8 @@ Projeto de player web/catalogador de fontes próprias ou autorizadas. A referên
 - A importação M3U classifica itens por metadados, grupo, extensão e padrão de episódio, mas pode errar em playlists com tags incomuns.
 - O protocolo Stremio é parcialmente implementado: leitura de manifest/catalog e busca simples de stream. Extras, paginação, recursos alternativos, meta, temporadas/episódios, streams externos e autenticação ainda não estão completos.
 - HLS depende da biblioteca externa Hls.js e de uma fonte que permita acesso; nem todo formato toca no navegador.
-- Não há EPG/XMLTV, múltiplas telas, Chromecast, controle remoto TV, sincronização de conta, perfil, controle parental, histórico/retomar, filtros por ano/nota/classificação, legendas ou instalação PWA completa.
+- O EPG XMLTV é básico e não tem grade completa por horário, atualização automática nem sincronização.
+- Não há múltiplas telas, Chromecast, controle remoto TV, sincronização de conta, perfil, controle parental, histórico/retomar, filtros por ano/nota/classificação, legendas ou instalação PWA completa.
 - O código foi verificado com compilação sintática do JavaScript inline; ainda precisa de testes manuais em Chrome/Firefox/TV e com fontes autorizadas reais.
 
 ## Privacidade e conteúdo
