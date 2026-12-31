@@ -11,7 +11,7 @@ Projeto de player web/catalogador de fontes próprias ou autorizadas. A referên
 - Playlist M3U/M3U8: importação por URL ou arquivo local, leitura de nome, logo, grupo, tvg-id e classificação básica de canais/filmes/séries.
 - XMLTV EPG opcional: importação de programação para canais com tvg-id correspondente.
 - API Xtream: tentativa de consultar VOD, séries e canais usando servidor, usuário e senha.
-- Formato Saimo: lê `catalogo.txt` de canais, `indice.txt`, arquivos de filmes/séries por letra, fontes com bases numeradas, temporadas/episódios e arquivos opcionais `fichas.txt`, `detalhes.txt` e `categorias.txt` (limite local de importação de 15 mil itens).
+- Formato Saimo: lê `catalogo.txt` de canais, `indice.txt`, arquivos de filmes/séries por letra, fontes com bases numeradas, temporadas/episódios e arquivos opcionais `fichas.txt`, `detalhes.txt`, `categorias.txt` e `destaques.txt` (limite local de importação de 15 mil itens).
 - Ficha de título e consulta a fontes de reprodução de addons.
 - Player HTML5 com Hls.js (HLS), mpegts.js (MPEG-TS), dash.js (DASH aberto) e tracks de legenda VTT compatíveis.
 - Xtream: navegação básica de séries por temporadas e episódios.
