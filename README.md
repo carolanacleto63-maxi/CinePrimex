@@ -8,7 +8,8 @@ Projeto de player web/catalogador de fontes próprias ou autorizadas. A referên
 - Busca local nos itens importados.
 - Favoritos salvos no navegador.
 - Addons Stremio: valida o manifesto e tenta importar os catálogos declarados.
-- Playlist M3U/M3U8: leitura do arquivo e importação dos canais, nome, logo e grupo.
+- Playlist M3U/M3U8: importação por URL ou arquivo local, leitura de nome, logo, grupo, tvg-id e classificação básica de canais/filmes/séries.
+- XMLTV EPG opcional: importação de programação para canais com tvg-id correspondente.
 - API Xtream: tentativa de consultar VOD, séries e canais usando servidor, usuário e senha.
 - Formato de lista Saimo: leitura do `catalogo.txt` de canais e tentativa de interpretar um índice de catálogo.
 - Ficha de título e consulta a fontes de reprodução de addons.
@@ -29,7 +30,7 @@ Projeto de player web/catalogador de fontes próprias ou autorizadas. A referên
 
 ## Limitações conhecidas — não considerar produção ainda
 
-- Não existe backend. O catálogo, favoritos, fontes e credenciais ficam no navegador atual e não sincronizam entre aparelhos.
+- Não existe backend. O catálogo, favoritos, fontes, progresso, EPG e credenciais Xtream ficam no navegador atual e não sincronizam entre aparelhos; existe botão para apagar os dados locais.
 - A API Xtream e M3U precisam de CORS liberado pelo servidor. Não há relay de servidor no projeto.
 - Alguns servidores Xtream não permitem consultas via navegador; a URL de vídeo pode exigir headers ou formato especial.
 - O parser do índice de filmes do formato Saimo é experimental. O catálogo Saimo real usa índices, fichas e arquivos por letra/parte; não está completamente implementado.
