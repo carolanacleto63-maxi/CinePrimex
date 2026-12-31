@@ -1,0 +1,2 @@
+base: 0 https://example.invalid/media/
+A	1	1	0
