@@ -11,7 +11,7 @@ Projeto de player web/catalogador de fontes próprias ou autorizadas. A referên
 - Playlist M3U/M3U8: importação por URL ou arquivo local, leitura de nome, logo, grupo, tvg-id e classificação básica de canais/filmes/séries.
 - XMLTV EPG opcional: importação de programação para canais com tvg-id correspondente.
 - API Xtream: tentativa de consultar VOD, séries e canais usando servidor, usuário e senha.
-- Formato de lista Saimo: leitura do `catalogo.txt` de canais e tentativa de interpretar um índice de catálogo.
+- Formato Saimo: lê `catalogo.txt` de canais, `indice.txt`, arquivos de filmes/séries por letra, fontes com bases numeradas, temporadas/episódios e arquivos opcionais `fichas.txt`, `detalhes.txt` e `categorias.txt` (limite local de importação de 15 mil itens).
 - Ficha de título e consulta a fontes de reprodução de addons.
 - Player HTML5 e Hls.js para streams HLS compatíveis.
 - Xtream: navegação básica de séries por temporadas e episódios.
@@ -33,7 +33,7 @@ Projeto de player web/catalogador de fontes próprias ou autorizadas. A referên
 - Não existe backend. O catálogo, favoritos, fontes, progresso, EPG e credenciais Xtream ficam no navegador atual e não sincronizam entre aparelhos; existe botão para apagar os dados locais.
 - A API Xtream e M3U precisam de CORS liberado pelo servidor. Não há relay de servidor no projeto.
 - Alguns servidores Xtream não permitem consultas via navegador; a URL de vídeo pode exigir headers ou formato especial.
-- O parser do índice de filmes do formato Saimo é experimental. O catálogo Saimo real usa índices, fichas e arquivos por letra/parte; não está completamente implementado.
+- O parser Saimo importa o índice e arquivos por letra, mas não implementa todos os arquivos opcionais, cache por letra, atualizações automáticas, Roku shards, fontes DASH com chave ou catálogo de 40 mil itens completo.
 - A importação M3U classifica itens por metadados, grupo, extensão e padrão de episódio, mas pode errar em playlists com tags incomuns.
 - O protocolo Stremio é parcialmente implementado: leitura de manifest/catalog e busca simples de stream. Extras, paginação, recursos alternativos, meta, temporadas/episódios, streams externos e autenticação ainda não estão completos.
 - HLS depende da biblioteca externa Hls.js e de uma fonte que permita acesso; nem todo formato toca no navegador.
