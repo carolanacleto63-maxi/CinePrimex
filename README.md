@@ -39,6 +39,10 @@ Projeto de player web/catalogador de fontes próprias ou autorizadas. A referên
 4. O workflow `.github/workflows/pages.yml` roda o smoke test e publica o site sempre que houver push na branch `main`.
 5. Aguarde o workflow terminar e o endereço Pages aparecer. Se Actions não estiver habilitado no repositório, habilite-o em Settings → Actions.
 
+## Testes estáticos
+
+Execute `node scripts/smoke-test.js` na raiz do projeto para verificar sintaxe JavaScript, referências DOM, assets PWA e exemplos dos parsers M3U/Saimo. As fixtures usam domínios `example.invalid`, sem streams reais.
+
 ## Limitações conhecidas — não considerar produção ainda
 
 - Não existe backend. O catálogo, favoritos, fontes, progresso, EPG e credenciais Xtream ficam no navegador atual e não sincronizam entre aparelhos; existe botão para apagar os dados locais.
