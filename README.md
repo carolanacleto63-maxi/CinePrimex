@@ -24,9 +24,9 @@ Projeto de player web/catalogador de fontes próprias ou autorizadas. A referên
 
 1. Abra Settings no repositório.
 2. Entre em Pages.
-3. Em Build and deployment, escolha Deploy from a branch.
-4. Selecione branch `main` e pasta `/(root)`.
-5. Salve e aguarde o endereço Pages aparecer.
+3. Em Build and deployment, escolha GitHub Actions como origem.
+4. O workflow `.github/workflows/pages.yml` roda o smoke test e publica o site sempre que houver push na branch `main`.
+5. Aguarde o workflow terminar e o endereço Pages aparecer. Se Actions não estiver habilitado no repositório, habilite-o em Settings → Actions.
 
 ## Limitações conhecidas — não considerar produção ainda
 
