@@ -4,10 +4,10 @@ Projeto de player web/catalogador de fontes próprias ou autorizadas. A referên
 
 ## O que existe no protótipo atual
 
-- Interface responsiva com navegação Início, Filmes, Séries, Animes, Ao vivo, Favoritos e Fontes.
+- Interface responsiva com navegação Início, Filmes, Séries, Animes, Doramas, Kids, Novelas, Ao vivo, Rádios, Favoritos e Fontes.
 - Busca local nos itens importados.
 - Favoritos salvos no navegador.
-- Addons Stremio: valida o manifesto e tenta importar os catálogos declarados.
+- Addons Stremio: valida manifest, importa catálogos com paginação limitada, consulta catálogos de busca enquanto digita e carrega meta/vídeos de séries sob demanda.
 - Playlist M3U/M3U8: importação por URL ou arquivo local, leitura de nome, logo, grupo, tvg-id e classificação básica de canais/filmes/séries.
 - XMLTV EPG opcional: importação de programação para canais com tvg-id correspondente.
 - API Xtream: tentativa de consultar VOD, séries e canais usando servidor, usuário e senha.
