@@ -13,7 +13,7 @@ Projeto de player web/catalogador de fontes próprias ou autorizadas. A referên
 - API Xtream: tentativa de consultar VOD, séries e canais usando servidor, usuário e senha.
 - Formato Saimo: lê `catalogo.txt` de canais, `indice.txt`, arquivos de filmes/séries por letra, fontes com bases numeradas, temporadas/episódios e arquivos opcionais `fichas.txt`, `detalhes.txt` e `categorias.txt` (limite local de importação de 15 mil itens).
 - Ficha de título e consulta a fontes de reprodução de addons.
-- Player HTML5 e Hls.js para streams HLS compatíveis.
+- Player HTML5 com Hls.js (HLS), mpegts.js (MPEG-TS), dash.js (DASH aberto) e tracks de legenda VTT compatíveis.
 - Xtream: navegação básica de séries por temporadas e episódios.
 - Retomada local de vídeo quando a fonte permite buscar posição.
 - Filtros por gênero para filmes e séries.
