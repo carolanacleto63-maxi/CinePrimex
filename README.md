@@ -13,6 +13,10 @@ Projeto de player web/catalogador de fontes próprias ou autorizadas. A referên
 - Formato de lista Saimo: leitura do `catalogo.txt` de canais e tentativa de interpretar um índice de catálogo.
 - Ficha de título e consulta a fontes de reprodução de addons.
 - Player HTML5 e Hls.js para streams HLS compatíveis.
+- Xtream: navegação básica de séries por temporadas e episódios.
+- Retomada local de vídeo quando a fonte permite buscar posição.
+- Filtros por gênero para filmes e séries.
+- Manifesto PWA, ícone e service worker para instalação/cache estático básico.
 - Dados locais por navegador via localStorage.
 
 ## Publicar com GitHub Pages
@@ -29,6 +33,7 @@ Projeto de player web/catalogador de fontes próprias ou autorizadas. A referên
 - A API Xtream e M3U precisam de CORS liberado pelo servidor. Não há relay de servidor no projeto.
 - Alguns servidores Xtream não permitem consultas via navegador; a URL de vídeo pode exigir headers ou formato especial.
 - O parser do índice de filmes do formato Saimo é experimental. O catálogo Saimo real usa índices, fichas e arquivos por letra/parte; não está completamente implementado.
+- A importação M3U classifica itens por metadados, grupo, extensão e padrão de episódio, mas pode errar em playlists com tags incomuns.
 - O protocolo Stremio é parcialmente implementado: leitura de manifest/catalog e busca simples de stream. Extras, paginação, recursos alternativos, meta, temporadas/episódios, streams externos e autenticação ainda não estão completos.
 - HLS depende da biblioteca externa Hls.js e de uma fonte que permita acesso; nem todo formato toca no navegador.
 - Não há EPG/XMLTV, múltiplas telas, Chromecast, controle remoto TV, sincronização de conta, perfil, controle parental, histórico/retomar, filtros por ano/nota/classificação, legendas ou instalação PWA completa.
