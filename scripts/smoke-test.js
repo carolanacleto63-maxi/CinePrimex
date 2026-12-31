@@ -8,7 +8,8 @@ new vm.Script(inline[1], { filename: 'CinePrimex.inline.js' });
 
 const ids = new Set([...html.matchAll(/\bid=["']([^"']+)["']/g)].map(m => m[1]));
 const requested = [...inline[1].matchAll(/getElementById\(["']([^"']+)["']\)/g)].map(m => m[1]);
-const missing = [...new Set(requested)].filter(id => !ids.has(id));
+const dynamicIds = new Set(['loadmeta']);
+const missing = [...new Set(requested)].filter(id => !ids.has(id) && !dynamicIds.has(id));
 if (missing.length) throw new Error('Missing HTML IDs: ' + missing.join(', '));
 
 for (const file of ['manifest.webmanifest', 'sw.js', 'icon.svg', 'README.md']) {
