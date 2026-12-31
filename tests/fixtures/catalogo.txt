@@ -1,0 +1,1 @@
+canal: Demo Channel logo: https://example.invalid/logo.png categoria: TV fonte: https://example.invalid/main.m3u8 nome: Main qualidade: HD fonte: https://example.invalid/backup.m3u8 nome: Backup qualidade: SD
