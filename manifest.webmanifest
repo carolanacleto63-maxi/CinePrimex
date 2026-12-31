@@ -1,12 +1,12 @@
 {
   "name": "CinePrimex",
   "short_name": "CinePrimex",
-  "description": "Organize e reproduza suas fontes de mídia autorizadas.",
+  "description": "Sua biblioteca pessoal de filmes, séries, canais e rádios.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#090910",
-  "theme_color": "#090910",
+  "background_color": "#080a10",
+  "theme_color": "#080a10",
   "icons": [
     {
       "src": "./icon.svg",
