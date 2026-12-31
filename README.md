@@ -21,6 +21,16 @@ Projeto de player web/catalogador de fontes próprias ou autorizadas. A referên
 - Dados locais por navegador via localStorage.
 - Exportação e restauração de backup JSON local (inclui URLs e credenciais; arquivo sensível).
 
+## Como usar
+
+1. Abra a página CinePrimex publicada.
+2. Em **Fontes / Addons**, cole o `manifest.json` de um addon Stremio público/autorizado e conecte.
+3. Para listas, cole uma URL M3U ou escolha um arquivo M3U/M3U8 do computador.
+4. Para Xtream, informe endereço do servidor, usuário e senha do seu serviço autorizado.
+5. Para listas no formato Saimo, informe a pasta que contém `catalogo.txt` e/ou a pasta com `indice.txt`.
+6. Se tiver guia XMLTV, cole a URL opcional junto da importação M3U.
+7. Abra um título e use **Buscar fontes de reprodução**; para canais e listas Saimo, escolha a fonte desejada.
+
 ## Publicar com GitHub Pages
 
 1. Abra Settings no repositório.
