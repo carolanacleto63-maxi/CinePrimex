@@ -4,7 +4,7 @@ Projeto de player web/catalogador de fontes próprias ou autorizadas. A referên
 
 ## O que existe no protótipo atual
 
-- Interface responsiva com navegação Início, Filmes, Séries, Animes, Doramas, Kids, Novelas, Ao vivo, Rádios, Favoritos e Fontes.
+- Interface responsiva com navegação Início, Filmes, Séries, Animes, Doramas, Kids, Novelas, Documentários, Ao vivo, Rádios, Favoritos e Fontes.
 - Busca local nos itens importados.
 - Favoritos salvos no navegador.
 - Addons Stremio: valida manifest, importa catálogos com paginação limitada, consulta catálogos de busca enquanto digita e carrega meta/vídeos de séries sob demanda.
