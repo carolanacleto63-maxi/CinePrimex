@@ -1,0 +1,43 @@
+# CinePrimex
+
+Projeto de player web/catalogador de fontes próprias ou autorizadas. A referência de fluxo é o Saimo TV, mas o CinePrimex mantém identidade e código próprios.
+
+## O que existe no protótipo atual
+
+- Interface responsiva com navegação Início, Filmes, Séries, Animes, Ao vivo, Favoritos e Fontes.
+- Busca local nos itens importados.
+- Favoritos salvos no navegador.
+- Addons Stremio: valida o manifesto e tenta importar os catálogos declarados.
+- Playlist M3U/M3U8: leitura do arquivo e importação dos canais, nome, logo e grupo.
+- API Xtream: tentativa de consultar VOD, séries e canais usando servidor, usuário e senha.
+- Formato de lista Saimo: leitura do `catalogo.txt` de canais e tentativa de interpretar um índice de catálogo.
+- Ficha de título e consulta a fontes de reprodução de addons.
+- Player HTML5 e Hls.js para streams HLS compatíveis.
+- Dados locais por navegador via localStorage.
+
+## Publicar com GitHub Pages
+
+1. Abra Settings no repositório.
+2. Entre em Pages.
+3. Em Build and deployment, escolha Deploy from a branch.
+4. Selecione branch `main` e pasta `/(root)`.
+5. Salve e aguarde o endereço Pages aparecer.
+
+## Limitações conhecidas — não considerar produção ainda
+
+- Não existe backend. O catálogo, favoritos, fontes e credenciais ficam no navegador atual e não sincronizam entre aparelhos.
+- A API Xtream e M3U precisam de CORS liberado pelo servidor. Não há relay de servidor no projeto.
+- Alguns servidores Xtream não permitem consultas via navegador; a URL de vídeo pode exigir headers ou formato especial.
+- O parser do índice de filmes do formato Saimo é experimental. O catálogo Saimo real usa índices, fichas e arquivos por letra/parte; não está completamente implementado.
+- O protocolo Stremio é parcialmente implementado: leitura de manifest/catalog e busca simples de stream. Extras, paginação, recursos alternativos, meta, temporadas/episódios, streams externos e autenticação ainda não estão completos.
+- HLS depende da biblioteca externa Hls.js e de uma fonte que permita acesso; nem todo formato toca no navegador.
+- Não há EPG/XMLTV, múltiplas telas, Chromecast, controle remoto TV, sincronização de conta, perfil, controle parental, histórico/retomar, filtros por ano/nota/classificação, legendas ou instalação PWA completa.
+- O código foi verificado com compilação sintática do JavaScript inline; ainda precisa de testes manuais em Chrome/Firefox/TV e com fontes autorizadas reais.
+
+## Privacidade e conteúdo
+
+CinePrimex não fornece nem hospeda filmes, séries, canais ou addons. Adicione somente fontes e mídia que você tenha autorização para usar. Não salve credenciais em dispositivos compartilhados. URLs Xtream com usuário e senha podem ficar guardadas no armazenamento local do navegador.
+
+## Referência de produto
+
+O Saimo TV documenta suporte a M3U, Xtream, listas próprias, addons Stremio, EPG, catálogo on-demand, favoritos e conta opcional. CinePrimex está construindo funcionalidades equivalentes de forma independente; esta versão não é uma réplica completa nem tem integração com serviços privados do Saimo.
