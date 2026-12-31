@@ -35,7 +35,7 @@ Projeto de player web/catalogador de fontes próprias ou autorizadas. A referên
 - Alguns servidores Xtream não permitem consultas via navegador; a URL de vídeo pode exigir headers ou formato especial.
 - O parser Saimo importa o índice e arquivos por letra, mas não implementa todos os arquivos opcionais, cache por letra, atualizações automáticas, Roku shards, fontes DASH com chave ou catálogo de 40 mil itens completo.
 - A importação M3U classifica itens por metadados, grupo, extensão e padrão de episódio, mas pode errar em playlists com tags incomuns.
-- O protocolo Stremio é parcialmente implementado: leitura de manifest/catalog e busca simples de stream. Extras, paginação, recursos alternativos, meta, temporadas/episódios, streams externos e autenticação ainda não estão completos.
+- O protocolo Stremio é parcialmente implementado: leitura de manifest/catalog e busca simples de stream. Extras de catálogo, recursos alternativos, sincronização de meta/episódios entre fontes, autenticação e streams torrent/DRM não estão completos. Meta e vídeos/episódios Stremio são carregados sob demanda.
 - HLS depende da biblioteca externa Hls.js e de uma fonte que permita acesso; nem todo formato toca no navegador.
 - O EPG XMLTV é básico e não tem grade completa por horário, atualização automática nem sincronização.
 - Não há múltiplas telas, Chromecast, controle remoto TV, sincronização de conta, perfil, controle parental, histórico/retomar, filtros por ano/nota/classificação, legendas ou instalação PWA completa.
