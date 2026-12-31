@@ -19,6 +19,7 @@ Projeto de player web/catalogador de fontes próprias ou autorizadas. A referên
 - Filtros por gênero para filmes e séries.
 - Manifesto PWA, ícone e service worker para instalação/cache estático básico.
 - Dados locais por navegador via localStorage.
+- Exportação e restauração de backup JSON local (inclui URLs e credenciais; arquivo sensível).
 
 ## Publicar com GitHub Pages
 
